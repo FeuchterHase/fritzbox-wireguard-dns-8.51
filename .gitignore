@@ -1,0 +1,5 @@
+# Only the reviewed public report and minimal configuration delta belong here.
+*
+!.gitignore
+!README.md
+!dns-ergaenzung.diff
