@@ -1,0 +1,5 @@
+--- bestehendes-profil.conf
++++ profil-mit-dns.conf
+@@ -1 +1,2 @@
+ [Interface]
++DNS = 8.8.8.8
